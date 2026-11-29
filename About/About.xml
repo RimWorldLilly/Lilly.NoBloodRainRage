@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Lilly - No Blood Rain Rage</name>
+  <author>Lilly</author>
+  <packageId>Lilly.NoBloodRainRage</packageId>
+  <description>Prevents BloodRage from being applied by Blood Rain. Blood Rain and its other effects remain active.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Anomaly</packageId>
+      <displayName>RimWorld - Anomaly</displayName>
+    </li>
+  </modDependencies>
+</ModMetaData>
