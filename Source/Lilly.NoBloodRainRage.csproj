@@ -5,8 +5,8 @@
     <Nullable>disable</Nullable>
     <AssemblyName>Lilly.NoBloodRainRage</AssemblyName>
     <RootNamespace>Lilly.NoBloodRainRage</RootNamespace>
-    <GameDir Condition="'$(GameDir)' == '' and Exists('G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assembly-CSharp.dll')">G:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>
-    <GameDir Condition="'$(GameDir)' == ''">Y:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>
+    <!-- Source 폴더가 RimWorld\Mods\Lilly.NoBloodRainRage\Source 아래에 있는 배치를 기준으로 함 -->
+    <GameDir Condition="'$(GameDir)' == ''">..\..\..</GameDir>
     <SteamAppsDir Condition="'$(SteamAppsDir)' == ''">$(GameDir)\..\..</SteamAppsDir>
     <OutputPath>..\1.7\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
