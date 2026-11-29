@@ -5,7 +5,8 @@
     <Nullable>disable</Nullable>
     <AssemblyName>Lilly.NoBloodRainRage</AssemblyName>
     <RootNamespace>Lilly.NoBloodRainRage</RootNamespace>
-    <GameDir Condition="'$(GameDir)' == '' and Exists('G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assembly-CSharp.dll')">G:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>\n    <GameDir Condition="'$(GameDir)' == ''">Y:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>
+    <GameDir Condition="'$(GameDir)' == '' and Exists('G:\\SteamLibrary\\steamapps\\common\\RimWorld\\Assembly-CSharp.dll')">G:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">Y:\\SteamLibrary\\steamapps\\common\\RimWorld</GameDir>
     <SteamAppsDir Condition="'$(SteamAppsDir)' == ''">$(GameDir)\..\..</SteamAppsDir>
     <OutputPath>..\1.7\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
