@@ -3,19 +3,32 @@
   <name>Lilly - No Blood Rain Rage</name>
   <author>Lilly</author>
   <packageId>Lilly.NoBloodRainRage</packageId>
-  <description>Prevents BloodRage from being applied by Blood Rain. Blood Rain and its other effects remain active.</description>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/Lilly.NoBloodRainRage</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-    </li>
-    <li>
-      <packageId>Ludeon.RimWorld.Anomaly</packageId>
-      <displayName>RimWorld - Anomaly</displayName>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
+    <li><packageId>Ludeon.RimWorld.Anomaly</packageId><displayName>RimWorld - Anomaly</displayName></li>
   </modDependencies>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.13</modVersion>
+  <description>Blood Rain 등으로 인해 폰에게 BloodRage 상태이상이 새로 부여되는 것을 차단하는 RimWorld 1.7용 Harmony 패치입니다. Blood Rain 날씨나 이상 현상 자체를 비활성화하지 않고, BloodRage 상태이상 추가만 막습니다.
+
+[주요 기능]
+• HediffSet.AddHediff 중 HediffDef를 첫 인수로 받는 오버로드를 대상으로 합니다.
+• 추가하려는 HediffDef의 defName이 BloodRage인 경우 해당 추가 호출을 취소하고 null 결과를 반환합니다.
+• BloodRage 이외의 상태이상은 패치 대상이 아니므로 정상적으로 추가됩니다.
+• 이미 모드 활성화 전에 부여되어 있던 BloodRage를 찾아 제거하지는 않습니다.
+
+[영향 범위 및 의존성]
+• Blood Rain 날씨 및 그 밖의 효과는 그대로 유지됩니다. BloodRage 상태이상만 새로 부여되지 않도록 합니다.
+• 이 패치는 BloodRage 추가 경로를 대상으로 하므로, 다른 원인으로 BloodRage가 부여되는 상황도 차단할 수 있습니다.
+• Harmony와 RimWorld - Anomaly DLC가 필요합니다.
+
+English
+Prevents the **BloodRage** hediff from being added to pawns in RimWorld 1.7.
+
+The Harmony patch targets HediffSet.AddHediff overloads that receive a HediffDef. When the requested Def is named **BloodRage**, the addition is cancelled. Other hediffs continue to be added normally.
+
+The mod does not disable Blood Rain weather or its other effects, and it does not remove BloodRage hediffs that were already present before the mod was enabled. Because the patch blocks the BloodRage hediff addition itself, it can also block that hediff when another source attempts to add it. Harmony and the Anomaly DLC are required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly.NoBloodRainRage#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.14</modVersion>
 </ModMetaData>
